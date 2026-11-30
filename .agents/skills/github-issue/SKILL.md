@@ -10,7 +10,7 @@ description: Use when the user requests creating a GitHub issue for this project
 ## 프로젝트와 대상 확인
 
 - 현재 프로젝트는 Java 21, Spring Boot, Gradle Wrapper 기반이다. 적용되는 `AGENTS.md`, 관련 소스·설정·테스트를 읽고 실행 시점의 구성을 확인한다.
-- **어노테이션 사용은 절대 금지한다.** 이슈의 해결 방향이나 코드 예제에서도 어노테이션·Lombok 사용을 제안하지 않는다. 기존 코드의 어노테이션을 임의로 수정하지 않는다.
+- 커밋 메시지의 자동 서명·공동 작성자 표기 금지 규칙을 자바 어노테이션 또는 Lombok 금지로 해석하지 않는다. 이슈에 불필요한 AI 생성 서명이나 공동 작성자 표기를 추가하지 않는다.
 - 이슈 등록 과정에서 소스 수정, 커밋, push, PR 생성은 하지 않는다. 별도 요청이 있으면 해당 범위 안에서 수행한다.
 - 생성 당시 origin은 `JinwooLeeDev/spring_rest_api`다. 이 값은 참고 정보이며 실행 시점의 remote와 사용자의 대상 지정이 우선한다. 다른 저장소에 자동으로 대체 등록하지 않는다.
 
