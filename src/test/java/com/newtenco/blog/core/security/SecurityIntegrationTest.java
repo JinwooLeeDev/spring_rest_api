@@ -20,11 +20,11 @@ class SecurityIntegrationTest {
     private MockMvc mockMvc;
 
     @Test
-    @DisplayName("기본 로그인 화면이 없어 /login은 404 API_NOT_FOUND이다")
+    @DisplayName("기본 로그인 화면이 없고 /login은 POST만 지원한다")
     void noLoginPage() throws Exception {
         mockMvc.perform(get("/login"))
-                .andExpect(status().isNotFound())
-                .andExpect(jsonPath("$.body.code").value("API_NOT_FOUND"));
+                .andExpect(status().isMethodNotAllowed())
+                .andExpect(jsonPath("$.body.code").value("METHOD_NOT_ALLOWED"));
     }
 
     @Test
